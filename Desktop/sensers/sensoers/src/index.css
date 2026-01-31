@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-main: #ffffff;
+    --card-summary: #e0f7fa;
+    --card-detail-item: #e0f7fa;
+    --text-primary: #1e2128;
+    --text-secondary: #64748b;
+    --accent: #3b82f6;
+  }
+
+  .dark {
+    --bg-main: #1e2128;
+    --card-summary: #272c35;
+    --card-detail-item: #38bdf81a;
+    --text-primary: #ffffff;
+    --text-secondary: #94a3b8;
+  }
+
+  body {
+    @apply transition-colors duration-300 antialiased font-sans;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+  }
+}
+
+.glass-search {
+  @apply bg-white border border-blue-100 rounded-xl px-4 py-2 flex items-center gap-2 shadow-sm;
+}
+
+.dark .glass-search {
+  @apply bg-[#272c35] border-white/10;
+}
+
+.aqi-circle-shadow {
+  box-shadow: 0 0 40px -10px rgba(59, 130, 246, 0.2);
+}
+
+.nav-label {
+  @apply text-[10px] uppercase tracking-wider font-medium mt-1;
+}
