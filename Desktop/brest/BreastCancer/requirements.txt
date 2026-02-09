@@ -1,0 +1,4 @@
+fastai==2.7.12
+gradio==3.39.0
+typing_extensions==4.7.1
+timm
